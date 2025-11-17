@@ -521,7 +521,7 @@
                       </div>
                     </li>
                     <li>
-                      <a routerLink="/HomePage">Home</a>
+                      <a href="" (click)="NavigatePageHome(); $event.preventDefault()">Home</a>
                       <ul>
                         <li>
                           <a href="#">new demos <span class="new-tag">new</span></a>
@@ -578,7 +578,7 @@
                       </ul>
                     </li>
                     <li>
-                      <a routerLink="/Items">shop</a>
+                      <a href="" (click)="NavigatePageItems(); $event.preventDefault()">shop</a>
                       <ul>
                         <li><a href="category-page.html">left sidebar</a></li>
                         <li><a href="category-page(right).html">right sidebar</a></li>
